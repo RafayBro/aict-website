@@ -10,6 +10,7 @@
   --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
   --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
 }
+
 ::selection {
     background-color: black;
     color: white;
@@ -55,14 +56,13 @@ img {
 }
 
 .developers {
-  color: var(--text);
   font-weight: 600;
-  font-size: 1rem;
+  font-size: 0.8rem;
   margin: 4px 0 16px;
 }
 
 .developers a {
-  color: var(--text);
+  color: var(--muted);
   text-decoration: none;
 }
 
