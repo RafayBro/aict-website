@@ -135,12 +135,6 @@ img {
   border-bottom: 1px solid var(--line);
 }
 
-.meta {
-  font-size: 0.8rem;
-  color: var(--muted);
-  margin-bottom: 12px;
-}
-
 .title {
   font-family: var(--font-display);
   font-size: clamp(2.5rem, 5vw, 4.25rem);
