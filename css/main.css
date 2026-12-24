@@ -1,7 +1,12 @@
 @view-transition {
   navigation: auto;
 }
-
+/*
+ * :root selects the root element (<html>).
+ * It allows to define global CSS variables.
+ * I can access them anywhere using var().
+ * Changing a variable updates all styles using it.
+ */
 :root {
   --bg: #ffffff;
   --text: #0a0a0a;
@@ -11,6 +16,7 @@
   --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
 }
 
+/* Cursor Selection (luks cool)*/
 ::selection {
     background-color: black;
     color: white;
