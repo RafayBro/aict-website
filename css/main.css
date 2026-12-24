@@ -62,7 +62,7 @@ img {
 }
 
 .developers a {
-  color: #0a0a0a;
+  color: var(--text);
   text-decoration: none;
 }
 
